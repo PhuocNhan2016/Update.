@@ -189,7 +189,7 @@
         "device_id": "4df3e152ecba2315",
         "key": "DECOR1",
         "expirydate": "9-3-2027",
-        "Allowoffline": true
+        "Allowoffline": false
     },
     {
         "device_id": "a2381f0bb79da7ea",
