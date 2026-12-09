@@ -183,7 +183,7 @@
         "device_id": "74e590341d34782c",
         "key": "DECOR",
         "expirydate": "8-3-2027",
-        "Allowoffline": true
+        "Allowoffline": false
     },
     {
         "device_id": "4df3e152ecba2315",
@@ -192,9 +192,9 @@
         "Allowoffline": true
     },
     {
-        "device_id": "eecdf3",
-        "key": "123",
-        "expirydate": "19-3-2026",
+        "device_id": "a2381f0bb79da7ea",
+        "key": "DECOR2",
+        "expirydate": "9-3-2027",
         "Allowoffline": false
     },
     {
